@@ -24,7 +24,7 @@ public class login extends AppCompatActivity {
         super.onCreate(saved_instance_state);
         setContentView(R.layout.login);
 
-        String username = "st20332485";
+        String username = "K-L4N";
         String password = "Password123";
 
         username_entry = findViewById(R.id.username_entry);
