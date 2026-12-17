@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Selected state: white-to-grey gradient -->
+    <item android:state_selected="true">
+        <shape android:shape="rectangle">
+            <gradient
+                android:startColor="#bababa"
+                android:endColor="#a3a3a3"
+                android:angle="45"
+                android:type="linear" />
+            <stroke
+                android:width="2dp"
+                android:color="#173B5B" />
+            <corners android:radius="30dp" />
+        </shape>
+    </item>
+
+    <!-- Default (unselected) state: blue gradient -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:startColor="#248ff2"
+                android:endColor="#054de8"
+                android:angle="45"
+                android:type="linear" />
+            <stroke
+                android:width="2dp"
+                android:color="#173B5B" />
+            <corners android:radius="30dp" />
+        </shape>
+    </item>
+
+</selector>
